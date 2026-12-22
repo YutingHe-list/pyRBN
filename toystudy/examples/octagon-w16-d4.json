@@ -1,0 +1,100 @@
+{
+  "config": {
+    "model": "rbn",
+    "function": "octagon",
+    "seed": 42,
+    "train_size": 10000,
+    "val_size": 2000,
+    "batch_size": 2048,
+    "width": 16,
+    "depth": 4,
+    "grid": 9,
+    "order": 3,
+    "dictionary_size": 8,
+    "embedding": "learned",
+    "max_depth": 256,
+    "residual": true,
+    "topk": null,
+    "capacity_factor": 1.5,
+    "train_depths": null,
+    "halting_threshold": 0.99,
+    "optimizer": "adamw",
+    "epochs": 1800,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "scheduler": "cosine",
+    "grad_clip": 0.0,
+    "routing_weight": 0.0,
+    "ponder_weight": 0.001,
+    "save_every": 50
+  },
+  "epoch": 1597,
+  "val_rmse": 0.28810071466338083,
+  "parameters": 30273,
+  "resolution": 300,
+  "metrics": [
+    {
+      "depth": 4,
+      "region": "overall",
+      "points": 90000,
+      "rmse": 0.2895123504638477,
+      "linear_macs_per_input": 104496
+    },
+    {
+      "depth": 4,
+      "region": "R1",
+      "points": 11175,
+      "rmse": 0.4554752030912548,
+      "linear_macs_per_input": 104496
+    },
+    {
+      "depth": 4,
+      "region": "R2",
+      "points": 11325,
+      "rmse": 0.11010281190751349,
+      "linear_macs_per_input": 104496
+    },
+    {
+      "depth": 4,
+      "region": "R3",
+      "points": 11175,
+      "rmse": 0.42568991339461415,
+      "linear_macs_per_input": 104496
+    },
+    {
+      "depth": 4,
+      "region": "R4",
+      "points": 11325,
+      "rmse": 0.11409985544740935,
+      "linear_macs_per_input": 104496
+    },
+    {
+      "depth": 4,
+      "region": "R5",
+      "points": 11175,
+      "rmse": 0.1456090416353653,
+      "linear_macs_per_input": 104496
+    },
+    {
+      "depth": 4,
+      "region": "R6",
+      "points": 11325,
+      "rmse": 0.4714515400824815,
+      "linear_macs_per_input": 104496
+    },
+    {
+      "depth": 4,
+      "region": "R7",
+      "points": 11235,
+      "rmse": 0.09569158855346349,
+      "linear_macs_per_input": 104496
+    },
+    {
+      "depth": 4,
+      "region": "R8",
+      "points": 11265,
+      "rmse": 0.07204991199333774,
+      "linear_macs_per_input": 104496
+    }
+  ]
+}

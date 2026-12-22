@@ -51,6 +51,8 @@ python -m toystudy train --model rbn --width 16 --depth 4 --seed 42 \
     --output runs/rbn-w16-d4
 ```
 
+The [example scores](examples/octagon-w16-d4.json) and [error map](../figs/octagon-w16-d4.png) come from the configuration above on CPU with two PyTorch threads, Python 3.12, PyTorch 2.16.0+cpu and NumPy 2.3.5. The selected checkpoint at epoch 1,597 had validation RMSE 0.28810 and test RMSE 0.28951. This is a single seed at width 16. The best configuration in Figure 3 comes from the wider capacity sweep.
+
 Compare the four fixed-depth baselines at an example width.
 
 ```bash

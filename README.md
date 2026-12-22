@@ -82,6 +82,12 @@ Open `runs/quick/eval/octagon.png` to compare the target, prediction and absolut
 
 The [experiment guide](toystudy/README.md) includes the paper settings, baseline commands, depth sweeps, ACT statistics, resuming training and confidence intervals across seeds. The three-epoch command above only checks the pipeline.
 
+### One trained example
+
+![Octagon target, prediction and absolute error for a width-16 RBN](figs/octagon-w16-d4.png)
+
+For this example we trained a width-16, depth-4 RBN with 30,273 parameters for 1,800 epochs on CPU. With seed 42, the lowest validation RMSE occurred at epoch 1,597. That checkpoint reached **0.2895 RMSE** on the 300 × 300 test grid. This is one run of the [small configuration](toystudy/README.md#fixed-depth-and-baselines). [View scores for all eight regions](toystudy/examples/octagon-w16-d4.json).
+
 ## Choosing hyperparameters
 
 - Start with a small width and dense routing. Increasing width $N$ increases the number of dictionary parameters quadratically. Increasing the number of recursive steps $L$ reuses the same dictionary.
