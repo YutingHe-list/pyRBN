@@ -1,12 +1,17 @@
-<img src="figs/main.png" width="940" alt="从目标函数、叠层网络和基函数逼近，到使用共享字典动态合成变换的递归基网络">
-
 # 递归基网络（RBN）
 
 这是 Yuting He 和 Shuo Li 的 ICLR 2027 论文 [**Infinite From Finite: Recursive Basis Networks**](https://openreview.net/forum?id=fWKGpAYUxZ) 的 PyTorch 实现。
 
 [English](README.md) · [快速入门](hellorbn.ipynb) · [交互教程](tutorials/) · [实验指南](toystudy/README.md) · [论文主页](https://yutinghe-list.github.io/publications/recursive-basis-networks/)
 
+<p align="center">
+  <a href="videos/infinite-from-finite.mp4"><img src="figs/rbn-preview.gif" width="680" alt="观看《Infinite From Finite》。同一个递归单元随状态变化合成不同的函数。"></a><br>
+  <a href="videos/infinite-from-finite.mp4"><strong>▶ 观看完整视频（1 分 30 秒）</strong></a> · <a href="https://github.com/YutingHe-list/pyRBN/raw/refs/heads/main/videos/infinite-from-finite.mp4">下载 MP4</a>
+</p>
+
 **同一个计算单元反复运行，能学会哪些变换？** RBN 先把输入映射为隐藏状态。每一次递归，组合器都会根据当前状态，为各个 B 样条基函数选择系数并加权组合。不同输入和不同步骤可以产生不同的变换，但它们始终共用一套字典和组合器参数。
+
+<img src="figs/main.png" width="940" alt="从目标函数、叠层网络和基函数逼近，到使用共享字典动态合成变换的递归基网络">
 
 本仓库提供函数逼近实验，涵盖 Octagon 八区域基准、推理深度缩放和自适应停机。论文中的视觉表征学习实验使用另一套训练流程。
 

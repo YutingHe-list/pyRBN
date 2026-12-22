@@ -1,12 +1,17 @@
-<img src="figs/main.png" width="940" alt="From a target function and stacked transformations to a shared basis dictionary with input-dependent composition">
-
 # Recursive Basis Networks (RBNs)
 
 PyTorch implementation of [**Infinite From Finite: Recursive Basis Networks**](https://openreview.net/forum?id=fWKGpAYUxZ) by Yuting He and Shuo Li, ICLR 2027.
 
 [Hello, RBN!](hellorbn.ipynb) · [Tutorials](tutorials/) · [Octagon experiments](toystudy/README.md) · [Project page](https://yutinghe-list.github.io/publications/recursive-basis-networks/) · [中文](README.zh-CN.md)
 
+<p align="center">
+  <a href="videos/infinite-from-finite.mp4"><img src="figs/rbn-preview.gif" width="680" alt="Watch Infinite From Finite. One shared cell changes its function as the state evolves."></a><br>
+  <a href="videos/infinite-from-finite.mp4"><strong>▶ Watch the full video (1:30)</strong></a> · <a href="https://github.com/YutingHe-list/pyRBN/raw/refs/heads/main/videos/infinite-from-finite.mp4">Download MP4</a>
+</p>
+
 **How much can a network do with one shared cell?** An RBN projects each input into a hidden state. At every step, a small network called the *composer* uses that state to mix learned coefficient profiles for each B-spline basis. The resulting transformation can change with the input and the step. Calling the same cell more times increases computation while keeping its parameters fixed.
+
+<img src="figs/main.png" width="940" alt="From a target function and stacked transformations to a shared basis dictionary with input-dependent composition">
 
 This repository covers the function approximation toy study, including the Octagon benchmark, test-time depth scaling and adaptive halting. The visual representation learning experiments use a separate training setup.
 
