@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyRBN"
+version = "0.1.0"
+description = "Recursive Basis Networks and the Octagon function approximation benchmark"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["torch>=2.1", "numpy>=1.24", "matplotlib>=3.7", "scipy>=1.10"]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab>=4", "ipykernel>=6"]
+
+[project.urls]
+Repository = "https://github.com/YutingHe-list/pyRBN"
+Paper = "https://openreview.net/forum?id=fWKGpAYUxZ"
+
+[tool.setuptools.packages.find]
+include = ["rbn*", "toystudy*"]
+
+[tool.setuptools.package-data]
+"rbn" = ["LICENSE*"]
+"toystudy.baselines" = ["LICENSE*"]
+
+[tool.ruff]
+line-length = 96
+target-version = "py310"
