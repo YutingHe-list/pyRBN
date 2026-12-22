@@ -4,7 +4,7 @@ PyTorch implementation of [**Infinite From Finite: Recursive Basis Networks**](h
 
 [Hello, RBN!](hellorbn.ipynb) · [Tutorials](tutorials/) · [Octagon experiments](toystudy/README.md) · [Project page](https://yutinghe-list.github.io/publications/recursive-basis-networks/) · [中文](README.zh-CN.md)
 
-https://github.com/user-attachments/assets/b8c173ba-88ca-43f3-8973-2502cdd2f8c2
+https://github.com/user-attachments/assets/9b7c9350-f34a-46f0-a495-878d131b979b
 
 **How much can a network do with one shared cell?** An RBN projects each input into a hidden state. At every step, a small network called the *composer* uses that state to mix learned coefficient profiles for each B-spline basis. The resulting transformation can change with the input and the step. Calling the same cell more times increases computation while keeping its parameters fixed.
 
