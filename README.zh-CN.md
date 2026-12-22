@@ -5,8 +5,8 @@
 [English](README.md) · [快速入门](hellorbn.ipynb) · [交互教程](tutorials/) · [实验指南](toystudy/README.md) · [论文主页](https://yutinghe-list.github.io/publications/recursive-basis-networks/)
 
 <p align="center">
-  <a href="videos/infinite-from-finite.mp4"><img src="figs/rbn-preview.gif" width="680" alt="观看《Infinite From Finite》。同一个递归单元随状态变化合成不同的函数。"></a><br>
-  <a href="videos/infinite-from-finite.mp4"><strong>▶ 观看完整视频（1 分 30 秒）</strong></a> · <a href="https://github.com/YutingHe-list/pyRBN/raw/refs/heads/main/videos/infinite-from-finite.mp4">下载 MP4</a>
+  <img src="figs/rbn-preview.gif" width="768" alt="《Infinite From Finite》演示 RBN 如何在每一步组合共享基函数，并对比 Octagon 和 CIFAR-100 上的实验结果。"><br>
+  <strong>Infinite From Finite</strong> · 1 分 30 秒 · 静音，英文字幕 · <a href="https://github.com/YutingHe-list/pyRBN/raw/refs/heads/main/videos/infinite-from-finite.mp4">下载英文解说版（MP4）</a>
 </p>
 
 **同一个计算单元反复运行，能学会哪些变换？** RBN 先把输入映射为隐藏状态。每一次递归，组合器都会根据当前状态，为各个 B 样条基函数选择系数并加权组合。不同输入和不同步骤可以产生不同的变换，但它们始终共用一套字典和组合器参数。
